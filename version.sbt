@@ -15,4 +15,4 @@
  * limitations under the License.
  */
 
-ThisBuild / version := "0.7.0.2-1.5.0-2"
+ThisBuild / version := "0.7.0.3-1.6.0-0"
