@@ -203,6 +203,7 @@
 ------------------------------------------------------------------------------------
 This project bundles the following dependencies under the Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt):
 
+software.amazon.awssdk:apache-client
 software.amazon.awssdk:s3
 software.amazon.awssdk:s3-transfer-manager
 software.amazon.awssdk:sts
